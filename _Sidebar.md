@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[Home](Lazy-Storage-Wiki)**
 
 **Playing**
 - [Getting Started](Getting-Started)

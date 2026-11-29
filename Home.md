@@ -1,3 +1,5 @@
+# Lazy Storage Wiki
+
 Lazy Storage makes storage management as lazy as possible. You get upgradeable chests, one place to see
 everything you own, and storage that organises itself by rules you set once.
 

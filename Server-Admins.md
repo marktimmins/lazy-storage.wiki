@@ -1,5 +1,3 @@
-# Server Admins
-
 Everything a server owner or modpack maker should know before running Lazy Storage on a server.
 
 ## Installing

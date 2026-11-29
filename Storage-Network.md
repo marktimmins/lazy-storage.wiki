@@ -1,5 +1,3 @@
-# Storage Network
-
 Place a **Storage Controller**, link your Lazy Chests to it, and every item in every linked chest shows up in one
 searchable screen. Take items out and put items in from there, and they go into the right chest automatically.
 

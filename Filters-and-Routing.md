@@ -1,5 +1,3 @@
-# Filters and Routing
-
 Tell each storage what belongs in it once, and the network puts every new item in the right place. This works for
 items you store from the terminal, and for [Sort All](Storage-Network#sort-all), which reorganises everything
 already stored.

@@ -1,5 +1,3 @@
-# Configuration
-
 Lazy Storage has a settings screen and two config files.
 
 ## Settings screen

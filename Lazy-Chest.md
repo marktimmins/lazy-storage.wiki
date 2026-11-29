@@ -1,5 +1,3 @@
-# Lazy Chest
-
 An upgradeable chest you can label, colour and sort, and that works with automation.
 
 ## Getting one

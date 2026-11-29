@@ -1,5 +1,3 @@
-# Controls
-
 ## In the world
 
 | Input | Target | Action |

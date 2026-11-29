@@ -1,5 +1,3 @@
-# Recipes
-
 Recipes appear in the recipe book once you've picked up the trigger item.
 
 ## Lazy Chest

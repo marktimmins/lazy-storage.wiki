@@ -1,5 +1,3 @@
-# Compatibility
-
 ## Installing
 
 - Install on **both the server and all clients**. The mod adds blocks and screens, so it isn't server-only or

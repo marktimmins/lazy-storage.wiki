@@ -1,5 +1,3 @@
-# Getting Started
-
 ## 1. Make a Lazy Chest
 
 You can get one in either of two ways:

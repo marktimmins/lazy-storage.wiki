@@ -1,11 +1,27 @@
 An upgradeable chest you can label, colour and sort, and that works with automation.
 
+<img src="images/items/lazy_chest.png" alt="Lazy Chest" width="96" align="right">
+
+| | |
+|---|---|
+| **ID** | `lazystorage:lazy_chest` |
+| **Type** | Block |
+| **Stacks to** | 64 |
+| **Tool** | Axe (fastest); drops without one |
+| **Hardness** | 2.5 |
+| **Blast resistance** | 2.5 |
+| **Tags** | `minecraft:mineable/axe` |
+| **Creative tab** | Lazy Storage |
+| **Added in** | 0.1.0 |
+
+![A wall of labelled Lazy Chests with front icons](images/chest-wall.png)
+
 ## Getting one
 
 | How | Details |
 |---|---|
-| Craft | Chest surrounded by iron nuggets (edges) and redstone dust (corners). See [Recipes](Recipes). |
-| Convert | **Sneak + right-click** a placed vanilla chest with a **Chest Upgrade Kit**. Contents are kept. A vanilla **double chest needs 2 kits** and becomes two separate Lazy Chests, each keeping its half's items. |
+| Craft | Chest surrounded by iron nuggets (edges) and redstone dust (corners). See [Recipe](#recipe) below. |
+| Convert | **Sneak + right-click** a placed vanilla chest with a **[Chest Upgrade Kit](Chest-Upgrade-Kit)**. Contents are kept. A vanilla **double chest needs 2 kits** and becomes two separate Lazy Chests, each keeping its half's items. |
 
 ### Why no double Lazy Chests?
 
@@ -33,10 +49,14 @@ The Linking Wand is the exception: it links or unlinks the chest with a plain ri
 **Modded dyes** work if the mod tags them with the common `c:dyes/<colour>` tags, which most mods do.
 The whole chest is dyed; the frame, latch and corner brackets keep their own colours.
 
+![Lazy Chests in all 16 dye colours](images/chest-colours.png)
+
 **Naming a name tag:** put it in an **anvil**, type a name and take it out (costs 1 level). Renaming from the
 chest screen is easier and free.
 
 ## The chest screen
+
+![A large Lazy Chest screen with a Netherite upgrade](images/chest-screen.png)
 
 | Part | What it does |
 |---|---|
@@ -66,7 +86,8 @@ Sorting also **compacts** the chest: partial stacks of the same item are merged.
 copies**, even without upgrades. They must be identical in every way, including enchantments and names, and
 **damaged** items never share a slot. You still take them out one at a time.
 
-**Stack Upgrades** multiply every slot (see [Recipes](Recipes#stack-upgrades)):
+**Stack Upgrades** multiply every slot ([Iron](Iron-Stack-Upgrade), [Gold](Gold-Stack-Upgrade),
+[Diamond](Diamond-Stack-Upgrade), [Netherite](Netherite-Stack-Upgrade)):
 
 | Upgrade | Most items | Ender pearls, eggs (stack to 16) | Tools, armour (don't stack) |
 |---|---|---|---|
@@ -79,6 +100,8 @@ copies**, even without upgrades. They must be identical in every way, including 
 Default multipliers; see [Configuration](Configuration).
 
 The chest's **corner brackets** show its tier: wood (no upgrade), iron, gold, diamond or netherite.
+
+![Lazy Chests with each stack upgrade tier, from wood to netherite corners](images/chest-upgrades.png)
 
 A slot shows its total in smaller digits so it fits (e.g. 1024); hover for the exact number. One slot always holds one kind
 of item. Clicking a big slot:
@@ -126,6 +149,8 @@ the middle of the front, over the latch, with the label above it. With no item t
 
 The item list has a search box (item name or id). Esc or a click outside it closes it.
 
+![Choosing a front icon from the searchable item list](images/front-icon-picker.png)
+
 The icon setting stays on the chest when you break and re-place it, like the label and upgrades.
 
 ## Redstone and automation
@@ -134,3 +159,10 @@ The icon setting stays on the chest when you break and re-place it, like the lab
 - **Hoppers** insert and extract. They take stacked tools and armour out one at a time.
 - **Modded pipes and conveyors** connect through the standard item APIs: NeoForge item handler capability and
   Fabric Transfer API.
+
+## Recipe
+
+![Lazy Chest recipe](images/recipes/lazy-chest.png)
+
+A **chest** in the middle, iron nuggets on the edges and redstone dust in the corners. Shows in the recipe book once
+you've held a **chest**. Or convert a placed chest with a [Chest Upgrade Kit](Chest-Upgrade-Kit).

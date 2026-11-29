@@ -18,7 +18,8 @@ with everything in all of them from one screen.
 ## Using it
 
 - **Right-click** it to open the **terminal**: every item in every linked storage, with search, sorting, views by
-  category and by chest, the Chest Manager, Sort All and a crafting grid. See [Storage Network](Storage-Network).
+  category and by chest, the Chest Manager, the Smelters tab, Sort All and a crafting grid. See
+  [Storage Network](Storage-Network).
 - **Link storages** to it with a [Linking Wand](Linking-Wand), or by placing [Lazy Chests](Lazy-Chest) and
   [Storage Connectors](Storage-Connector) touching it (or touching something already linked). Auto-linking
   only works for the player who placed the controller; others use the wand.

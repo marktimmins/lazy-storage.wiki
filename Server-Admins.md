@@ -36,6 +36,11 @@ right-clicking blocks in claims they aren't trusted in. With that in mind:
 - **Auto-linking** (placing a storage next to a network) only works for the player who placed the controller.
   Everyone else uses the wand. This stops someone outside a claim joining a chest to a network inside it.
   Controllers placed in early test builds have no recorded owner and auto-link for everyone.
+- **Wall-linking** (sneak + right-click with the wand) links every storage touching the clicked one. It only
+  spreads through storages placed by the clicking player or by whoever placed the clicked storage (or with no
+  recorded placer), and never takes a storage that belongs to another controller unless the clicking player placed
+  it. Storages placed before placers were recorded have none, so they can join a wall; they still can't be taken
+  from another player's network unless you placed them.
 - Sneak + right-click actions on a Lazy Chest (dye, pearls, upgrades, name tags) run after other mods' checks, so a
   claim mod that blocks the click blocks them too. Adventure mode and spawn protection are respected.
 - **Storage Connectors** read the inventory they face even across a claim border, the same as hoppers and pipes.
@@ -44,10 +49,19 @@ right-clicking blocks in claims they aren't trusted in. With that in mind:
 
 ## Performance
 
-- Each open terminal refreshes its view every 10 ticks. The scan of the network is shared by everyone viewing the
-  same controller.
+- An open terminal shows its own player's changes at once, changes to linked Lazy Chests (other players, hoppers)
+  within 2 ticks, and checks other connected inventories every 10 ticks. The scan of the network is shared by
+  everyone viewing the same controller.
 - Terminal actions from each player are limited per tick, so a modified client can't flood the server.
-- Sort All works for at most `sortAllMillisPerTick` (3 ms by default) per tick. It pauses if the controller's chunk
+- Smelters (connectors on furnaces) are serviced once a second per controller: each can collect its output, take
+  a batch to cook and top up fuel. What the network holds is looked up in the controller's shared contents (rebuilt
+  at most every 10 ticks), so a furnace waiting for coal the network doesn't have costs almost nothing.
+- Open terminals refresh the Chest Manager, Smelters and section lists every 10 ticks; only the item grid
+  refreshes faster when linked chests change.
+- Rules editor actions, like terminal actions, are limited per tick per player.
+- Sort All works for at most `sortAllMillisPerTick` (3 ms by default) per tick. It counts each storage's contents
+  once and keeps the counts up to date as it moves items, so a network that's already sorted finishes in a few ticks
+  (a test network of 12 chests and 27,000 items: about 10 ms of work in total). It pauses if the controller's chunk
   unloads, and nothing is lost if it stops.
 - Big networks still cost more than small ones: hundreds of large upgraded chests make terminals, Sort All and
   hopper-fed "Keep sorted" chests heavier. If your server is busy, keep `maxPearls` and the stack multipliers

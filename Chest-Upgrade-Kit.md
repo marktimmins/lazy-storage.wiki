@@ -9,7 +9,7 @@ Turns a vanilla chest you've already placed into a [Lazy Chest](Lazy-Chest), wit
 | **Stacks to** | 64 |
 | **Used up** | Yes, one per chest |
 | **Creative tab** | Lazy Storage |
-| **Added in** | 0.1.0 |
+| **Added in** | 1.0.0 |
 
 ## Using it
 

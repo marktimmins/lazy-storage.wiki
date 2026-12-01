@@ -10,7 +10,7 @@ Makes every slot of a [Lazy Chest](Lazy-Chest) hold **4 times** as much.
 | **Used up** | Yes |
 | **Multiplier** | x4 |
 | **Creative tab** | Lazy Storage |
-| **Added in** | 0.1.0 |
+| **Added in** | 1.0.0 |
 
 ## Using it
 

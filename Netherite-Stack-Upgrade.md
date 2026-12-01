@@ -11,7 +11,7 @@ Makes every slot of a [Lazy Chest](Lazy-Chest) hold **16 times** as much.
 | **Multiplier** | x16 |
 | **Fire resistant** | Yes (survives lava and fire, like netherite) |
 | **Creative tab** | Lazy Storage |
-| **Added in** | 0.1.0 |
+| **Added in** | 1.0.0 |
 
 ## Using it
 

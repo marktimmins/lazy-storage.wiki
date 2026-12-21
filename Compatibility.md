@@ -32,7 +32,7 @@ the mod's stack size.
 
 ## Recipe viewers
 
-**JEI, EMI and REI** are supported, on both loaders:
+**JEI and REI** are supported on both loaders, and **EMI** on Minecraft 1.21.1 (it has no newer build):
 
 - The **+** button on a crafting recipe fills the terminal's [crafting grid](Storage-Network#crafting) from your
   storage (Shift + click for as many as possible). If something is missing, the button says so.

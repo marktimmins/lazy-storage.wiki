@@ -15,6 +15,12 @@ with everything in all of them from one screen.
 | **Creative tab** | Lazy Storage |
 | **Added in** | 1.0.0 |
 
+## Recipe
+
+![Storage Controller recipe](images/recipes/storage-controller.png)
+
+A [Lazy Chest](Lazy-Chest) in the middle, surrounded by iron ingots (corners) and redstone dust (edges). Shows in the recipe book once you've held a **Lazy Chest**.
+
 ## Using it
 
 - **Right-click** it to open the **terminal**: every item in every linked storage, with search, sorting, views by
@@ -40,9 +46,3 @@ loads; their link isn't lost. These are the default numbers; servers can change 
 - Its **links don't** carry over: re-link your storages after moving it. The storages themselves keep their rules
   and contents.
 - Remembers who placed it, for [auto-linking](Server-Admins#permissions-and-claims).
-
-## Recipe
-
-![Storage Controller recipe](images/recipes/storage-controller.png)
-
-A [Lazy Chest](Lazy-Chest) in the middle, surrounded by iron ingots (corners) and redstone dust (edges). Shows in the recipe book once you've held a **Lazy Chest**.
